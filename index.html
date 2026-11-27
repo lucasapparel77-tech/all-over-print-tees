@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>全印花T恤官网 · Custom All-Over Print T-Shirts</title>
+    <meta name="description" content="Custom all-over print T-shirts made in Yiwu, China. Full sublimation printing across the front, back and sleeves on 100% polyester quick-dry fabric — built for marathon teams, events and brands worldwide." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-soft: #f4f4f1;
+        --ink: #16181d;
+        --ink-2: #454a54;
+        --ink-3: #7a8089;
+        --line: #e3e3dc;
+        --accent: #e8400c;
+        --accent-ink: #c93408;
+        --teal: #0e7c86;
+        --card: #ffffff;
+        --chip: #16181d;
+        --chip-ink: #ffffff;
+        --field: #ffffff;
+        --shadow: 0 18px 40px -18px rgba(22, 24, 29, .25);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121317;
+          --bg-soft: #1a1c20;
+          --ink: #f2f2ee;
+          --ink-2: #c3c7cd;
+          --ink-3: #8b9098;
+          --line: #2c2f36;
+          --accent: #ff5a26;
+          --accent-ink: #ff7a4d;
+          --teal: #2fb3bf;
+          --card: #1a1c20;
+          --chip: #f2f2ee;
+          --chip-ink: #16181d;
+          --field: #1e2025;
+          --shadow: 0 18px 40px -18px rgba(0, 0, 0, .6);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- nav ---------- */
+      .nav {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-in { display: flex; align-items: center; gap: 18px; height: 60px; }
+      .brand { font-family: "Barlow Condensed", "Noto Sans SC", sans-serif; font-weight: 700; font-size: 22px; letter-spacing: .04em; text-decoration: none; white-space: nowrap; }
+      .brand em { font-style: normal; color: var(--accent); }
+      .nav-links { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+      .nav-links a { text-decoration: none; font-weight: 600; font-size: 15px; color: var(--ink-2); padding: 8px 10px; border-radius: 6px; white-space: nowrap; }
+      .nav-links a:hover { color: var(--ink); background: var(--bg-soft); }
+      .nav-cta { background: var(--accent); color: #fff !important; }
+      .nav-cta:hover { background: var(--accent-ink) !important; color: #fff !important; }
+      @media (max-width: 640px) {
+        .nav-links a:not(.nav-cta) { display: none; }
+        .nav-in { gap: 10px; }
+        .brand { font-size: 17px; }
+        .nav-cta { padding: 8px 10px; font-size: 14px; }
+      }
+      @media (max-width: 420px) { .cta-zh { display: none; } }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 52px 0 0; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
+      @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; } }
+      .hero h1 {
+        font-family: "Barlow Condensed", "Noto Sans SC", sans-serif;
+        font-weight: 700; font-size: clamp(44px, 6.4vw, 76px);
+        line-height: .98; letter-spacing: .01em; margin: 0 0 6px; text-transform: uppercase;
+      }
+      .hero h1 .zh { display: block; font-family: "Noto Sans SC", sans-serif; font-weight: 900; font-size: .52em; letter-spacing: .06em; margin-top: 12px; color: var(--ink); text-transform: none; }
+      .hero h1 .hl { color: var(--accent); }
+      .hero p.lede { font-size: 19px; color: var(--ink-2); margin: 18px 0 26px; max-width: 34em; }
+      .hero p.lede .zh { color: var(--ink-3); font-size: 16px; }
+      .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-weight: 700; font-size: 16px; text-decoration: none; cursor: pointer;
+        padding: 12px 22px; border-radius: 8px; border: 1px solid transparent; min-height: 48px;
+      }
+      .btn-primary { background: var(--accent); color: #fff; }
+      .btn-primary:hover { background: var(--accent-ink); }
+      .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+      .btn-ghost:hover { border-color: var(--ink-3); }
+      .hero-photo { border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+      .hero-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 2.35; }
+      .hero-photo figcaption { font-size: 13.5px; color: var(--ink-3); padding: 10px 2px 0; background: var(--bg); box-shadow: none; }
+      figure { margin: 0; }
+      .fact-strip { display: flex; flex-wrap: wrap; gap: 10px; margin: 34px 0 0; padding: 22px 0 30px; border-top: 1px solid var(--line); }
+      .fact { display: flex; align-items: baseline; gap: 8px; padding-right: 26px; }
+      .fact b { font-family: "Barlow Condensed", sans-serif; font-size: 21px; font-weight: 700; letter-spacing: .02em; }
+      .fact span { color: var(--ink-2); font-size: 15px; }
+
+      /* ---------- sections ---------- */
+      section { padding: 64px 0; }
+      section.soft { background: var(--bg-soft); }
+      .sec-head { max-width: 720px; margin-bottom: 34px; }
+      .sec-head h2 { font-family: "Barlow Condensed", "Noto Sans SC", sans-serif; font-weight: 700; font-size: clamp(32px, 4.4vw, 46px); line-height: 1.05; margin: 0 0 10px; text-transform: uppercase; letter-spacing: .01em; }
+      .sec-head h2 .zh { font-family: "Noto Sans SC", sans-serif; font-weight: 900; font-size: .58em; letter-spacing: .05em; }
+      .sec-head p { color: var(--ink-2); margin: 0; font-size: 17.5px; }
+
+      /* ---------- style cards ---------- */
+      .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+      @media (max-width: 880px) { .cards { grid-template-columns: 1fr; } }
+      .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+      .card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: #fff; }
+      .card-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .card h3 { margin: 0; font-size: 20px; font-weight: 700; }
+      .card h3 .zh { color: var(--ink-2); font-weight: 500; font-size: 16px; }
+      .card p { margin: 0; color: var(--ink-2); font-size: 15.5px; flex: 1; }
+      .card .btn { margin-top: 10px; align-self: flex-start; padding: 9px 16px; min-height: 42px; font-size: 15px; }
+
+      /* ---------- why / split ---------- */
+      .split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+      @media (max-width: 880px) { .split { grid-template-columns: 1fr; } }
+      .split img.round { border-radius: 14px; width: 100%; object-fit: cover; box-shadow: var(--shadow); }
+      .feat { list-style: none; margin: 26px 0 0; padding: 0; }
+      .feat li { display: flex; gap: 14px; padding: 15px 0; border-top: 1px solid var(--line); }
+      .feat li:first-child { border-top: none; padding-top: 4px; }
+      .feat .n { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 20px; color: var(--accent); min-width: 34px; }
+      .feat b { display: block; font-size: 17.5px; }
+      .feat span { color: var(--ink-2); font-size: 15.5px; }
+
+      /* ---------- preview tool ---------- */
+      .tool { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: start; }
+      @media (max-width: 880px) { .tool { grid-template-columns: 1fr; } }
+      .stage { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px; display: flex; justify-content: center; }
+      .stage svg { width: min(340px, 100%); height: auto; }
+      .swatches { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 6px 0 20px; }
+      .swatch {
+        display: flex; align-items: center; gap: 10px; text-align: left; cursor: pointer;
+        background: var(--field); border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px;
+        font: inherit; font-weight: 600; font-size: 15px; color: var(--ink); min-height: 52px;
+      }
+      .swatch[aria-pressed="true"] { border-color: var(--accent); }
+      .swatch .dot { width: 30px; height: 30px; border-radius: 50%; flex: none; border: 1px solid rgba(0,0,0,.12); }
+      .field label { display: block; font-weight: 600; font-size: 15px; margin: 0 0 7px; }
+      .field label .zh { color: var(--ink-3); font-weight: 500; }
+      .field { margin-bottom: 16px; }
+      input[type="text"], input[type="email"], select, textarea {
+        width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+        background: var(--field); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+      }
+      textarea { min-height: 96px; resize: vertical; }
+      input:focus, select:focus, textarea:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: transparent; }
+      .tool-note { color: var(--ink-2); font-size: 15.5px; }
+
+      /* ---------- specs ---------- */
+      .spec-table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+      .spec-table th, .spec-table td { text-align: left; padding: 14px 18px; font-size: 16px; vertical-align: top; }
+      .spec-table th { width: 30%; font-weight: 700; border-bottom: 1px solid var(--line); background: var(--bg-soft); }
+      .spec-table td { border-bottom: 1px solid var(--line); color: var(--ink-2); }
+      .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: none; }
+      .spec-table .zh { color: var(--ink-3); font-size: 14px; }
+      @media (max-width: 640px) {
+        .spec-table, .spec-table tbody, .spec-table tr, .spec-table th, .spec-table td { display: block; width: 100%; }
+        .spec-table th { border-bottom: none; padding-bottom: 2px; }
+        .spec-table td { padding-top: 0; }
+      }
+
+      /* ---------- steps ---------- */
+      .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; counter-reset: step; }
+      @media (max-width: 1000px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+      .step { border-top: 3px solid var(--ink); padding-top: 14px; }
+      .step .num { font-family: "Barlow Condensed", sans-serif; font-size: 34px; font-weight: 700; color: var(--accent); line-height: 1; }
+      .step h3 { margin: 8px 0 6px; font-size: 17.5px; }
+      .step p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+      /* ---------- inquiry ---------- */
+      .inquiry-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
+      @media (max-width: 880px) { .inquiry-grid { grid-template-columns: 1fr; } }
+      .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+      @media (max-width: 560px) { .form-2col { grid-template-columns: 1fr; } }
+      .summary-box {
+        background: var(--chip); color: var(--chip-ink); border-radius: 12px; padding: 22px;
+        position: sticky; top: 84px;
+      }
+      .summary-box h3 { margin: 0 0 4px; font-size: 18px; }
+      .summary-box p.hint { margin: 0 0 14px; font-size: 14px; opacity: .72; }
+      .summary-box pre {
+        white-space: pre-wrap; word-break: break-word; margin: 0 0 16px;
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; line-height: 1.65;
+        background: rgba(127,127,127,.14); border-radius: 8px; padding: 14px;
+      }
+      .summary-box .btn { width: 100%; }
+      .copied-msg { display: none; margin-top: 10px; font-size: 14.5px; font-weight: 600; text-align: center; }
+      .copied-msg.show { display: block; }
+
+      /* ---------- faq / footer ---------- */
+      details { border-top: 1px solid var(--line); padding: 6px 0; }
+      details:last-of-type { border-bottom: 1px solid var(--line); }
+      summary { cursor: pointer; font-weight: 700; font-size: 17.5px; padding: 12px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      summary::-webkit-details-marker { display: none; }
+      summary::after { content: "+"; font-family: "Barlow Condensed", sans-serif; font-size: 26px; color: var(--accent); font-weight: 700; }
+      details[open ] summary::after { content: "–"; }
+      details p { margin: 0 0 16px; color: var(--ink-2); max-width: 46em; }
+      footer { border-top: 1px solid var(--line); padding: 34px 0 44px; color: var(--ink-2); font-size: 15px; }
+      .foot-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+      footer b { color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="wrap nav-in">
+        <a class="brand" href="#top">ALL-OVER PRINT <em>TEES</em></a>
+        <div class="nav-links">
+          <a href="#styles">Styles 款式</a>
+          <a href="#why">Why Us 优势</a>
+          <a href="#preview">Preview 预览</a>
+          <a href="#specs">Specs 规格</a>
+          <a href="#process">Process 流程</a>
+          <a href="#inquiry" class="nav-cta">Get a Quote <span class="cta-zh">询价</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <h1>Your design.<br /><span class="hl">Every inch</span> of the shirt.
+              <span class="zh">全印花 T 恤定制 · 前后袖满版印花</span>
+            </h1>
+            <p class="lede">Custom all-over print T-shirts with full sublimation printing — your artwork wraps the front, back and both sleeves in one seamless design. Made in Yiwu, China for running teams, events and brands worldwide.<br />
+            <span class="zh">热升华满版印花，前片、后片、双袖一体成型；100% 涤纶速干面料，为马拉松跑团、赛事活动和品牌客户定制。</span></p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#inquiry">Start an Inquiry 发起询盘</a>
+              <a class="btn btn-ghost" href="#preview">Try the Design Preview 试试效果预览</a>
+            </div>
+          </div>
+          <figure>
+            <div class="hero-photo">
+              <img src="assets/hero-team.jpg" alt="A running team posing together in matching colorful all-over print T-shirts" />
+            </div>
+            <figcaption>Matching full-print team shirts at a race event · 赛事跑团的全印花团服</figcaption>
+          </figure>
+        </div>
+        <div class="fact-strip">
+          <div class="fact"><b>100%</b><span>polyester quick-dry fabric 涤纶速干面料</span></div>
+          <div class="fact"><b>360°</b><span>print coverage — front, back &amp; sleeves 前后袖全覆盖</span></div>
+          <div class="fact"><b>Full colour</b><span>photo-quality sublimation 全彩高清印花</span></div>
+          <div class="fact"><b>Yiwu, China</b><span>factory direct, shipping worldwide 工厂直供 · 全球发货</span></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="styles">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Print Styles <span class="zh">印花款式</span></h2>
+          <p>Every style below is printed edge to edge with your own artwork. Send us a design you already have, or describe an idea and we will build the print file with you. 以下款式都可换成你自己的图稿满版印制。</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/tee-splash.jpg" alt="T-shirt covered edge to edge in a vivid rainbow splash all-over print" />
+            <div class="card-body">
+              <h3>Bold Splash <span class="zh">· 鲜艳满印</span></h3>
+              <p>High-energy colour that wraps the whole shirt — a favourite for festivals, promotions and brands that want to be seen from across the street.</p>
+              <button class="btn btn-ghost" type="button" data-style="Bold Splash 鲜艳满印">Quote this style 按此款询价</button>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/tee-geo.jpg" alt="All-over print T-shirt with a red and blue geometric gradient design" />
+            <div class="card-body">
+              <h3>Geometric Gradient <span class="zh">· 几何渐变</span></h3>
+              <p>Clean shapes and colour fades with a sporty feel. Works beautifully for running clubs and event shirts where the whole team wears one design.</p>
+              <button class="btn btn-ghost" type="button" data-style="Geometric Gradient 几何渐变">Quote this style 按此款询价</button>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/tee-sleeve.jpg" alt="White T-shirt with detailed colourful artwork printed over both sleeves and shoulders" />
+            <div class="card-body">
+              <h3>Statement Sleeves <span class="zh">· 袖部印花</span></h3>
+              <p>A quieter body with detailed artwork across the shoulders and sleeves — proof that all-over printing can be subtle as well as loud.</p>
+              <button class="btn btn-ghost" type="button" data-style="Statement Sleeves 袖部印花">Quote this style 按此款询价</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="why">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <div class="sec-head" style="margin-bottom:0">
+              <h2>Why All-Over Print <span class="zh">为什么选全印花</span></h2>
+              <p>Regular printing puts a design on one flat area of a finished shirt. We print the fabric panels first, then sew — so the artwork becomes part of the shirt itself.</p>
+            </div>
+            <ul class="feat">
+              <li><span class="n">01</span><div><b>Printed before sewing 先印后缝</b><span>Each panel is sublimation-printed flat, then cut and sewn. The design flows over seams and around the body with no gaps and no white edges.</span></div></li>
+              <li><span class="n">02</span><div><b>Colour that stays 色彩持久</b><span>Sublimation dye bonds into the polyester fibres, so the print will not crack, peel or fade the way surface prints do — wash after wash.</span></div></li>
+              <li><span class="n">03</span><div><b>Nothing on the skin 零胶感</b><span>There is no ink layer sitting on top of the fabric. The shirt stays soft, breathable and light, with no stiff or rubbery feel.</span></div></li>
+              <li><span class="n">04</span><div><b>Built to move 为运动而生</b><span>Lightweight, breathable, quick-drying and stretchable — the same shirt works for a marathon start line and an all-day outdoor event.</span></div></li>
+            </ul>
+          </div>
+          <img class="round" src="assets/factory.jpg" alt="Printed T-shirt panels moving along a sublimation production line in the factory" />
+        </div>
+      </div>
+    </section>
+
+    <section id="preview">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Design Preview <span class="zh">效果预览</span></h2>
+          <p>A quick feel for how a full-print design wraps a shirt. Pick a pattern direction, add your team or brand name, and see it on the garment — then send it with your inquiry.</p>
+        </div>
+        <div class="tool">
+          <div class="stage">
+            <svg viewBox="0 0 300 300" role="img" aria-label="T-shirt design preview">
+              <defs>
+                <linearGradient id="pat-rainbow" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffd319" /><stop offset=".35" stop-color="#ff2975" />
+                  <stop offset=".65" stop-color="#8c1eff" /><stop offset="1" stop-color="#2bb3ff" />
+                </linearGradient>
+                <linearGradient id="pat-sunset" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ff9a3d" /><stop offset=".55" stop-color="#e8400c" /><stop offset="1" stop-color="#5b1a6e" />
+                </linearGradient>
+                <linearGradient id="pat-ocean" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7be0d3" /><stop offset=".5" stop-color="#0e7c86" /><stop offset="1" stop-color="#0b3556" />
+                </linearGradient>
+                <pattern id="pat-geo" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+                  <rect width="46" height="46" fill="#14213d" />
+                  <path d="M0 46 L23 0 L46 46 Z" fill="#fca311" />
+                  <circle cx="23" cy="30" r="6" fill="#e5e5e5" />
+                </pattern>
+                <pattern id="pat-dots" width="34" height="34" patternUnits="userSpaceOnUse">
+                  <rect width="34" height="34" fill="#fdfdf8" />
+                  <circle cx="8" cy="9" r="4.5" fill="#e8400c" /><circle cx="25" cy="24" r="4.5" fill="#0e7c86" />
+                  <circle cx="26" cy="6" r="2.6" fill="#f4b400" /><circle cx="9" cy="26" r="2.6" fill="#14213d" />
+                </pattern>
+                <clipPath id="shirtClip">
+                  <path d="M108 38 L64 52 L28 104 L66 122 L78 104 L78 262 Q78 272 88 272 L212 272 Q222 272 222 262 L222 104 L234 122 L272 104 L236 52 L192 38 Q186 62 150 62 Q114 62 108 38 Z" />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#shirtClip)">
+                <rect id="shirtFill" x="0" y="0" width="300" height="300" fill="url(#pat-rainbow)" />
+              </g>
+              <path d="M108 38 L64 52 L28 104 L66 122 L78 104 L78 262 Q78 272 88 272 L212 272 Q222 272 222 262 L222 104 L234 122 L272 104 L236 52 L192 38 Q186 62 150 62 Q114 62 108 38 Z"
+                    fill="none" stroke="rgba(20,22,28,.35)" stroke-width="2" />
+              <path d="M108 38 Q114 62 150 62 Q186 62 192 38 Q186 74 150 74 Q114 74 108 38 Z" fill="rgba(20,22,28,.18)" />
+              <text id="shirtText" x="150" y="168" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="30" letter-spacing="2" fill="#ffffff" style="paint-order:stroke" stroke="rgba(0,0,0,.28)" stroke-width="4">YOUR TEAM</text>
+            </svg>
+          </div>
+          <div>
+            <div class="field">
+              <label>Pattern direction <span class="zh">· 图案方向</span></label>
+              <div class="swatches" role="group" aria-label="Pattern direction">
+                <button type="button" class="swatch" data-pattern="pat-rainbow" aria-pressed="true"><span class="dot" style="background:linear-gradient(135deg,#ffd319,#ff2975,#8c1eff,#2bb3ff)"></span>Rainbow Splash 彩虹泼墨</button>
+                <button type="button" class="swatch" data-pattern="pat-sunset" aria-pressed="false"><span class="dot" style="background:linear-gradient(180deg,#ff9a3d,#e8400c,#5b1a6e)"></span>Sunset Fade 落日渐变</button>
+                <button type="button" class="swatch" data-pattern="pat-ocean" aria-pressed="false"><span class="dot" style="background:linear-gradient(135deg,#7be0d3,#0e7c86,#0b3556)"></span>Ocean Deep 海洋深蓝</button>
+                <button type="button" class="swatch" data-pattern="pat-geo" aria-pressed="false"><span class="dot" style="background:repeating-linear-gradient(45deg,#14213d 0 6px,#fca311 6px 12px)"></span>Geo Contrast 几何撞色</button>
+                <button type="button" class="swatch" data-pattern="pat-dots" aria-pressed="false"><span class="dot" style="background:radial-gradient(circle at 35% 35%,#e8400c 3px,#fdfdf8 3.5px)"></span>Confetti Dots 缤纷圆点</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="pv-name">Team / brand name on the chest <span class="zh">· 印在胸前的队名或品牌名</span></label>
+              <input type="text" id="pv-name" maxlength="18" value="YOUR TEAM" autocomplete="off" />
+            </div>
+            <p class="tool-note">This preview is a rough mock-up to explore directions. Your final shirt is printed from your own high-resolution artwork, checked panel by panel before production.<br />预览只是示意效果；正式生产会用你的高清图稿逐片核对后再印制。</p>
+            <button class="btn btn-primary" type="button" id="pv-use">Use this direction in my inquiry 带此方向去询盘</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="specs">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Specifications <span class="zh">产品规格</span></h2>
+          <p>The standard build for our all-over print tee. Most points can be adjusted to your market — tell us what you need in the inquiry.</p>
+        </div>
+        <table class="spec-table">
+          <tbody>
+            <tr><th>Fabric <span class="zh">面料</span></th><td>100% polyester performance knit — lightweight, breathable, quick-drying, with comfortable stretch. <span class="zh">100% 涤纶速干面料，轻盈透气，带弹力。</span></td></tr>
+            <tr><th>Printing <span class="zh">印花</span></th><td>Full sublimation, edge to edge: front, back and both sleeves in one continuous design. Unlimited colours, gradients and photo detail at no extra complexity. <span class="zh">热升华满版印花，颜色与渐变不限。</span></td></tr>
+            <tr><th>Neckline <span class="zh">领型</span></th><td>Round crew neck with ribbed collar. <span class="zh">圆领罗纹领口。</span></td></tr>
+            <tr><th>Fit &amp; sizes <span class="zh">版型尺码</span></th><td>Men's, women's and kids' fits; full size runs with custom size charts on request. <span class="zh">男款、女款、童款，可按需定制尺码表。</span></td></tr>
+            <tr><th>Personalisation <span class="zh">个性化</span></th><td>Individual names and numbers can be printed shirt by shirt — ideal for race teams and clubs. <span class="zh">可逐件印不同姓名与号码，适合跑团和俱乐部。</span></td></tr>
+            <tr><th>Custom options <span class="zh">可选项</span></th><td>Your own neck label, hangtag and individual polybag packing are available. <span class="zh">可定制领标、吊牌与单件包装。</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="uses">
+      <div class="wrap">
+        <div class="split">
+          <img class="round" src="assets/team-event.jpg" alt="A corporate running team wearing matching gradient all-over print shirts with race bibs" />
+          <div>
+            <div class="sec-head" style="margin-bottom:0">
+              <h2>Made For <span class="zh">应用场景</span></h2>
+            </div>
+            <ul class="feat">
+              <li><span class="n">→</span><div><b>Marathons &amp; running clubs 马拉松与跑团</b><span>One design for the whole team, each shirt with its own name and number. Lightweight and quick-drying over any distance.</span></div></li>
+              <li><span class="n">→</span><div><b>Events &amp; promotions 活动与推广</b><span>Staff and participant shirts that turn a crowd into a moving billboard for your event or sponsor.</span></div></li>
+              <li><span class="n">→</span><div><b>Brands &amp; merch 品牌与周边</b><span>Edge-to-edge artwork gives small brands a retail-grade product without a print-size limit.</span></div></li>
+              <li><span class="n">→</span><div><b>Teams &amp; uniforms 团队制服</b><span>Sports clubs, esports teams and company outings — one identity, every size, reorders matched to the original colours.</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="process">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>How Ordering Works <span class="zh">定制流程</span></h2>
+          <p>From artwork to doorstep in five steps. You approve the design and the sample before anything goes into bulk production.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Send artwork 发图稿</h3><p>Share your design file, or your idea and references. We check resolution and panel layout for free.</p></div>
+          <div class="step"><div class="num">02</div><h3>Digital mock-up 效果图</h3><p>We place your artwork on the shirt panels and send a mock-up so you can see exactly how it wraps.</p></div>
+          <div class="step"><div class="num">03</div><h3>Sample 打样</h3><p>A physical sample is printed and sewn for your approval of colours, fabric and fit.</p></div>
+          <div class="step"><div class="num">04</div><h3>Production 生产</h3><p>Panels are printed, cut and sewn, then checked piece by piece against the approved sample.</p></div>
+          <div class="step"><div class="num">05</div><h3>Pack &amp; ship 打包发货</h3><p>Folded, bagged and packed to your specification, then shipped worldwide by air or sea.</p></div>
+        </div>
+        <div class="split" style="margin-top:56px">
+          <div>
+            <div class="sec-head" style="margin-bottom:14px">
+              <h2>The Factory <span class="zh">工厂</span></h2>
+            </div>
+            <p style="color:var(--ink-2); margin:0 0 14px">We are a garment factory in Yiwu, Zhejiang — China's small-commodity export hub — working in the clothing wholesale supply chain. All-over print T-shirts are our speciality: printing, sewing and packing are handled under one roof, so the colours you approve on the sample are the colours that ship.</p>
+            <p style="color:var(--ink-2); margin:0">印花、缝制、包装在同一工厂完成，样品确认的颜色就是大货的颜色。欢迎通过下方询盘和我们聊聊你的图稿。</p>
+          </div>
+          <img class="round" src="assets/workshop.jpg" alt="Workers heat-pressing printed T-shirts beside stacks of finished colourful shirts" />
+        </div>
+      </div>
+    </section>
+
+    <section id="inquiry">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Send an Inquiry <span class="zh">发起询盘</span></h2>
+          <p>Fill in what you know — even a rough idea is fine. The form builds a ready-to-send inquiry message on the right; copy it and send it to us through your usual channel, or keep it as your order brief.</p>
+        </div>
+        <div class="inquiry-grid">
+          <form id="inq-form" novalidate>
+            <div class="field">
+              <label for="f-style">Style 款式</label>
+              <select id="f-style">
+                <option>Bold Splash 鲜艳满印</option>
+                <option>Geometric Gradient 几何渐变</option>
+                <option>Statement Sleeves 袖部印花</option>
+                <option>My own artwork 完全用自己的图稿</option>
+                <option>Not sure yet 还不确定</option>
+              </select>
+            </div>
+            <div class="form-2col">
+              <div class="field">
+                <label for="f-use">Main use 用途</label>
+                <select id="f-use">
+                  <option>Marathon / running team 马拉松跑团</option>
+                  <option>Event / promotion 活动推广</option>
+                  <option>Brand / retail 品牌销售</option>
+                  <option>Team uniform 团队制服</option>
+                  <option>Other 其他</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-qty">Estimated quantity 预估数量</label>
+                <select id="f-qty">
+                  <option>Sample first 先打样</option>
+                  <option>100 – 300 pcs</option>
+                  <option>300 – 1,000 pcs</option>
+                  <option>1,000 – 5,000 pcs</option>
+                  <option>5,000+ pcs</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-2col">
+              <div class="field">
+                <label for="f-fit">Fit &amp; sizes 版型尺码</label>
+                <input type="text" id="f-fit" placeholder="e.g. Men S–2XL / 男款 S–2XL" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="f-country">Destination country 目的国家</label>
+                <input type="text" id="f-country" placeholder="e.g. Germany / 德国" autocomplete="off" />
+              </div>
+            </div>
+            <div class="form-2col">
+              <div class="field">
+                <label for="f-name">Your name 你的名字</label>
+                <input type="text" id="f-name" placeholder="Name" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="f-contact">Email or WhatsApp 联系方式</label>
+                <input type="text" id="f-contact" placeholder="So we can reply / 方便我们回复你" autocomplete="email" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-notes">About your design 设计说明</label>
+              <textarea id="f-notes" placeholder="Colours, artwork you have, names/numbers, deadline… 颜色、图稿、姓名号码、交期等"></textarea>
+            </div>
+          </form>
+          <aside class="summary-box" aria-live="polite">
+            <h3>Your inquiry 询盘内容</h3>
+            <p class="hint">Updates as you type · 随填随更新</p>
+            <pre id="inq-summary"></pre>
+            <button class="btn btn-primary" type="button" id="copy-btn">Copy Inquiry 复制询盘</button>
+            <div class="copied-msg" id="copied-msg">Copied — paste it into WhatsApp or email and send it to us. 已复制，粘贴到微信 / WhatsApp / 邮件发给我们即可。</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="faq">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Questions <span class="zh">常见问题</span></h2>
+        </div>
+        <details>
+          <summary>What artwork files should I send? 需要提供什么图稿？</summary>
+          <p>Vector files (AI, PDF, EPS) are best. High-resolution PNG or JPG also works — as a guide, the artwork should be at least 150 DPI at the full print size of the panel. If you only have an idea or a low-resolution image, send it anyway and we will tell you honestly what is possible.</p>
+        </details>
+        <details>
+          <summary>Will the print crack or fade? 印花会开裂或掉色吗？</summary>
+          <p>No. Sublimation dye becomes part of the polyester fibre itself rather than a layer on top, so there is nothing to crack or peel, and the colours stay bright through repeated washing.</p>
+        </details>
+        <details>
+          <summary>Can every shirt have a different name and number? 每件能印不同姓名号码吗？</summary>
+          <p>Yes. Because each panel is printed digitally, individual names and numbers cost no extra setup — this is one of the most popular options for marathon teams and clubs.</p>
+        </details>
+        <details>
+          <summary>Is the fabric see-through or heavy? 面料厚不厚、透不透？</summary>
+          <p>It is a lightweight performance knit made for running: breathable and quick-drying, comfortable in warm weather, and opaque in normal wear — including on white-based designs.</p>
+        </details>
+        <details>
+          <summary>Can I get a sample before a bulk order? 大货前可以先打样吗？</summary>
+          <p>Yes — sampling is step three of our process. We print and sew a real shirt from your artwork so you can check colours, fabric and fit before committing to bulk production.</p>
+        </details>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap foot-grid">
+        <div>
+          <b>All-Over Print Tees</b> · Custom sublimation T-shirt factory<br />
+          Yiwu, Zhejiang, China · Shipping worldwide 中国义乌 · 全球发货
+        </div>
+        <div>
+          Custom all-over print T-shirts for running teams, events and brands.<br />
+          全印花 T 恤定制 — 前片、后片、双袖，一件衣服就是一整幅画布。
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        // ---------- design preview ----------
+        var patternNames = {
+          "pat-rainbow": "Rainbow Splash 彩虹泼墨",
+          "pat-sunset": "Sunset Fade 落日渐变",
+          "pat-ocean": "Ocean Deep 海洋深蓝",
+          "pat-geo": "Geo Contrast 几何撞色",
+          "pat-dots": "Confetti Dots 缤纷圆点"
+        };
+        var currentPattern = "pat-rainbow";
+        var fill = document.getElementById("shirtFill");
+        var shirtText = document.getElementById("shirtText");
+        var pvName = document.getElementById("pv-name");
+        var swatches = Array.prototype.slice.call(document.querySelectorAll(".swatch"));
+        swatches.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            swatches.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+            btn.setAttribute("aria-pressed", "true");
+            currentPattern = btn.getAttribute("data-pattern");
+            fill.setAttribute("fill", "url(#" + currentPattern + ")");
+          });
+        });
+        function syncShirtText() {
+          var v = pvName.value.trim() || "YOUR TEAM";
+          shirtText.textContent = v.toUpperCase();
+          var size = v.length > 12 ? 22 : (v.length > 8 ? 26 : 30);
+          shirtText.setAttribute("font-size", size);
+        }
+        pvName.addEventListener("input", syncShirtText);
+        syncShirtText();
+
+        // ---------- inquiry form ----------
+        var fields = {
+          style: document.getElementById("f-style"),
+          use: document.getElementById("f-use"),
+          qty: document.getElementById("f-qty"),
+          fit: document.getElementById("f-fit"),
+          country: document.getElementById("f-country"),
+          name: document.getElementById("f-name"),
+          contact: document.getElementById("f-contact"),
+          notes: document.getElementById("f-notes")
+        };
+        var summary = document.getElementById("inq-summary");
+        function val(el, fallback) {
+          var v = (el.value || "").trim();
+          return v ? v : fallback;
+        }
+        function buildSummary() {
+          var lines = [
+            "INQUIRY — Custom All-Over Print T-Shirts",
+            "----------------------------------------",
+            "Style 款式: " + fields.style.value,
+            "Main use 用途: " + fields.use.value,
+            "Quantity 数量: " + fields.qty.value,
+            "Fit & sizes 尺码: " + val(fields.fit, "—"),
+            "Destination 目的地: " + val(fields.country, "—"),
+            "Name 名字: " + val(fields.name, "—"),
+            "Contact 联系方式: " + val(fields.contact, "—"),
+            "Design notes 设计说明: " + val(fields.notes, "—")
+          ];
+          summary.textContent = lines.join("\n");
+        }
+        Object.keys(fields).forEach(function (k) {
+          fields[k].addEventListener("input", buildSummary);
+          fields[k].addEventListener("change", buildSummary);
+        });
+        buildSummary();
+
+        // style card buttons preselect the style
+        Array.prototype.slice.call(document.querySelectorAll("[data-style]")).forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var wanted = btn.getAttribute("data-style");
+            var opts = fields.style.options;
+            for (var i = 0; i < opts.length; i++) {
+              if (opts[i].text.replace(/\s+/g, " ").indexOf(wanted.split(" ")[0]) === 0 || opts[i].text === wanted) {
+                fields.style.selectedIndex = i; break;
+              }
+            }
+            buildSummary();
+            document.getElementById("inquiry").scrollIntoView({ behavior: "smooth" });
+          });
+        });
+
+        // preview -> inquiry
+        document.getElementById("pv-use").addEventListener("click", function () {
+          var extra = "Preview direction 预览方向: " + patternNames[currentPattern] +
+            (pvName.value.trim() ? " · Chest text 胸前文字: " + pvName.value.trim() : "");
+          var cur = fields.notes.value.trim();
+          fields.notes.value = cur ? cur + "\n" + extra : extra;
+          buildSummary();
+          document.getElementById("inquiry").scrollIntoView({ behavior: "smooth" });
+        });
+
+        // copy button
+        var copyBtn = document.getElementById("copy-btn");
+        var copiedMsg = document.getElementById("copied-msg");
+        copyBtn.addEventListener("click", function () {
+          var text = summary.textContent;
+          function done() {
+            copiedMsg.classList.add("show");
+            copyBtn.textContent = "Copied ✓ 已复制";
+            setTimeout(function () {
+              copiedMsg.classList.remove("show");
+              copyBtn.textContent = "Copy Inquiry 复制询盘";
+            }, 4000);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+          } else { fallbackCopy(text); done(); }
+        });
+        function fallbackCopy(text) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      })();
+    </script>
+  </body>
+</html>
